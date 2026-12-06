@@ -89,12 +89,6 @@ The project uses **MySQL** to store:
 - Questions and options
 - Student examination results
 
-## **🚀 Future Enhancements**
-
-- Admin dashboard for managing examinations
-- Performance analytics
-- Improved user interface
-
 ## **👩‍💻 Author**
 
 **Nisha**
